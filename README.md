@@ -60,6 +60,14 @@ BrightSmile follows a layered backend architecture designed to separate responsi
 * JWT expiration validation.
 * Authentication filters for incoming requests.
 
+  ## 🔐 Default Credentials
+
+| Username | Password | Role |
+|----------|----------|------|
+| `admin` | `admin123` | `ADMIN` |
+| `recepcionista` | `recepcionista123` | `RECEPCIONISTA` |
+| `dentista` | `dentista123` | `DENTISTA` |
+
 ### 📅 Appointment Management
 
 * Create new appointments.
